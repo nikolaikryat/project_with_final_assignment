@@ -7,7 +7,7 @@ def pytest_addoption(parser):
                      help="Choose language")
 
 
-@pytest.fixture(scope="function")
+@pytest.fixture(scope="function") # фикстура открытия и закрытия браузера, добавления выбора языка в cmd
 def browser(request):
     language = request.config.getoption("language")
     browser = None
