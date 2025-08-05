@@ -16,3 +16,8 @@ class ProductPageLocators():
     PRODUCT_PRICE_AFTER_ADD = (By.CSS_SELECTOR, "#messages > div.alert.alert-safe.alert-noicon.alert-info.fade.in > div > p:nth-child(1) > strong")
     SUCCESS_MESSAGE = (By.CSS_SELECTOR, "#messages > div:nth-child(1) > div")
     LOGIN_LINK = (By.CSS_SELECTOR, "#login_link")
+
+class BasketPageLocators():
+    BASKET_LINK = (By.CSS_SELECTOR, "#default > header > div.page_inner > div > div.basket-mini.pull-right.hidden-xs > span > a")
+    BASKET_EMPTY_STATUS = (By.CSS_SELECTOR, "#content_inner > p")
+    BASKET_ADDED_STATUS = (By.CSS_SELECTOR, "#messages > div:nth-child(1)")
