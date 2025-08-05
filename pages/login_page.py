@@ -1,6 +1,8 @@
 from .base_page import BasePage
 from .locators import LoginPageLocators
 
+import time
+
 
 class LoginPage(BasePage):
     def should_be_login_page(self):
@@ -16,3 +18,7 @@ class LoginPage(BasePage):
 
     def should_be_register_form(self):
         assert self.is_element_present(*LoginPageLocators.REG_LOCATOR), "Register locator is not presented"
+
+    def register_new_user(email, password):
+        email = str(time.time()) + "@fakemail.org"
+        password = str(time.time()) + "123"
