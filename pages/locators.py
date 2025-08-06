@@ -9,6 +9,11 @@ class LoginPageLocators():
     LOGIN_LOCATOR = (By.CSS_SELECTOR, "#login_form > h2")
     REG_LOCATOR = (By.CSS_SELECTOR, "#register_form > h2")
 
+    LOGIN_REG_INPUT = (By.CSS_SELECTOR, "#id_registration-email")
+    PASS_REG_INPUT_1 = (By.CSS_SELECTOR, "#id_registration-password1")
+    PASS_REG_INPUT_2 = (By.CSS_SELECTOR, "#id_registration-password2")
+    LOGIN_BUTTON = (By.CSS_SELECTOR, "#register_form > button")
+
 class ProductPageLocators():
     PRODUCT_NAME = (By.CSS_SELECTOR, "#content_inner > article > div.row > div.col-sm-6.product_main > h1")
     PRODUCT_PRICE = (By.CSS_SELECTOR, "#content_inner > article > div.row > div.col-sm-6.product_main > p.price_color")

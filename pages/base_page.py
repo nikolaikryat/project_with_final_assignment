@@ -6,7 +6,7 @@ from selenium.common.exceptions import TimeoutException
 import math
 
 from .locators import BasketPageLocators
-from .locators import Base
+from .locators import MainPageLocators
 
 class BasePage():
     def __init__(self, browser, url, timeout=10):
